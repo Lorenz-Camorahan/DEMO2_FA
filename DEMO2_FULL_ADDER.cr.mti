@@ -1,0 +1,15 @@
+C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/testbench.v {1 {vlog -work work -stats=none C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/testbench.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module testbench
+
+Top level modules:
+	testbench
+
+} {} {}} C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/DEMO2_FULL_ADDER.v {1 {vlog -work work -stats=none C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/DEMO2_FULL_ADDER.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module DEMO2_FULL_ADDER
+
+Top level modules:
+	DEMO2_FULL_ADDER
+
+} {} {}}

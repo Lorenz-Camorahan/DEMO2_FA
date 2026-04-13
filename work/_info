@@ -1,0 +1,58 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/camor/Documents/FPGA_DEMO/T09/DEMO1_XOR
+vDEMO2_FULL_ADDER
+Z0 !s110 1776106651
+!i10b 1
+!s100 =AjSP[[5`UoY4Hf6B7PVU0
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I>7X6dG6oC:9`m4K4g>9MR1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER
+w1776106348
+8C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/DEMO2_FULL_ADDER.v
+FC:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/DEMO2_FULL_ADDER.v
+!i122 0
+L0 17 19
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1776106651.000000
+!s107 C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/DEMO2_FULL_ADDER.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/DEMO2_FULL_ADDER.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+n@d@e@m@o2_@f@u@l@l_@a@d@d@e@r
+vtestbench
+R0
+!i10b 1
+!s100 XDjW<0ZWE5gb3N@@4meJe3
+R1
+IO`zlSY>@76;dme<lb?h2h0
+R2
+R3
+w1776106574
+8C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/testbench.v
+FC:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/testbench.v
+!i122 1
+L0 3 33
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO2_FULL_ADDER/testbench.v|
+!i113 1
+R6
+R7
